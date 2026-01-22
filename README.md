@@ -9,6 +9,9 @@ Goal is purely to explore the super low level world, and make something that act
 Simply run:
 ```nasm -f bin boot.asm -o boot.bin```
 
+# Is it for real?
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/bfe5a800-f890-4692-9036-96b1b370e856" />
+
 
 ## Tools
 - NASM
